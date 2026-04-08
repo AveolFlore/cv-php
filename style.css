@@ -1,0 +1,63 @@
+body {
+    font-family: Arial;
+    background: linear-gradient(to right, #0f172a, #1e3a8a);
+    color: #000;
+}
+.container {
+    background: #fff;
+    padding: 20px;
+    width: 500px;
+    margin: 30px auto;
+    border-radius: 10px;
+}
+input, select, textarea {
+    width: 100%;
+    padding: 8px;
+    margin: 8px 0;
+}
+button {
+    padding: 8px 15px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.error {
+    color: red;
+}
+/* CV */
+.cv {
+    display: flex;
+    width: 80%;
+    margin: 30px auto;
+}
+.left {
+    background: #1e3a8a;
+    color: white;
+    padding: 20px;
+    width: 30%;
+}
+.right {
+    background: #f1f5f9;
+    padding: 20px;
+    width: 70%;
+}
+.badge {
+    display: inline-block;
+    background: #3b82f6;
+    padding: 5px 10px;
+    border-radius: 15px;
+    margin: 5px;
+    color: white;
+}
+.level {
+    background: #2563eb;
+    color: white;
+    padding: 5px 15px;
+    border-radius: 20px;
+}
+h2 {
+    border-bottom: 2px solid #2563eb;
+    padding-bottom: 5px;
+}
